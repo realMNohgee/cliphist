@@ -1,4 +1,5 @@
 # cliphist 📋
+![CI](https://github.com/realMNohgee/cliphist/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 **Clipboard history tracker for macOS.** Zero dependencies, pure Python stdlib.
 
